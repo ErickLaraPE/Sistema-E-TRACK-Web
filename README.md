@@ -1,6 +1,6 @@
-# 🚀 [School-Dashboard]
+# 🚀 [Sistema E-TRACK]
 
-Aplicación que muestra datos estadisticos en un dashboard sobre una escuela.
+Aplicación que se encarga de monitorear el estado de las guias de remision en un area logistica.
 
 ## 🏗️ Arquitectura del Sistema: Arquitectura por Capas
 
