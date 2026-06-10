@@ -1,6 +1,6 @@
 # 🚀 [Sistema E-TRACK]
 
-Aplicación que se encarga de monitorear el estado de las guias de remision en un area logistica.
+Aplicación que se encarga de monitorear el estado de las guias de remision en un area logistica. Para acceder a ver la organizacion y arquitectura de la aplicacion, contactame para darle el acceso temporal.
 
 ## 🏗️ Arquitectura del Sistema: Arquitectura por Capas
 
